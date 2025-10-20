@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme{
+  --font-roboto: "Roboto", sans-serif;
+  --color-main: #0C036B;
+  --color-accent: #BAE435;
+}
+
+.slick-dots {
+  bottom: 20px !important;
+}
+.slick-dots li button:before {
+  color: white !important;
+  opacity: 0.7;
+}
+.slick-dots li.slick-active button:before {
+  color: white !important;
+  opacity: 1;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;     
+}
